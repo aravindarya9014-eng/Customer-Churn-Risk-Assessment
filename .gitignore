@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.vscode/
+.ipynb_checkpoints/
+.env 
+churn_risk_predictions.csv
+cleaned_customer_churn.csv
+customer_churn_dashboard.csv
+customer_churn_risk_predictions.csv
+encoded_customer_churn.csv
